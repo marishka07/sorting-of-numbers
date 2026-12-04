@@ -66,19 +66,6 @@ END
    - If **No**, repeat the process from Step 2.  
    - If **Yes**, stop the program.  
 ---
-## Program (Descending order)
-
-```asm
-
-
-
-
-```
-## OUTPUT(Descending order)
-
-
-
----
 ## RESULT:
 Thus the sorting of given data was done using 8051 keil software.
 
